@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Italus Vitrified</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+
+
+      <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            overflow: hidden;
+            background: linear-gradient(-45deg, #000000, #111111, #1a1a1a, #000000);
+            background-size: 400% 400%;
+            animation: bgAnimation 15s ease infinite;
+        }
+
+        /* Slow Background Animation */
+        @keyframes bgAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            text-align: center;
+            padding: 60px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 50px rgba(255, 215, 0, 0.2);
+        }
+
+        /* Luxury Gold Gradient Text */
+        h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #FFD700, #FFA500, #FFD700);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: goldShine 3s linear infinite;
+        }
+
+        /* Gold Shine Animation */
+        @keyframes goldShine {
+            to { background-position: 200% center; }
+        }
+
+        p {
+            font-size: 18px;
+            color: #ccc;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            padding: 15px 50px;
+            font-size: 18px;
+            background: linear-gradient(45deg, gold, orange);
+            color: black;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.4s ease;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px gold;
+        }
+
+    </style>
+
+    
+</head>
+
+<body>
+
+    <div class="container">
+        <img src="C:\Users\ADMIN\Desktop\Python\Image\logo bgremove.png" alt="Italus Logo" class="logo">
+
+
+        <h1>Italus Vitrified</h1>
+        <p>Premium Tile Collection | 600 x 1200 mm Series</p>
+
+        <button class="btn" onclick="window.location.href='collection.html'">
+            View Collection
+        </button>
+    </div>
+
+</body>
+</html>
+
+
+
+

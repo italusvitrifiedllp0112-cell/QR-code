@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Italus Vitrified - Tiles Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(-45deg, #000000, #111111, #1a1a1a, #000000);
+            background-size: 400% 400%;
+            animation: bgAnimation 12s ease infinite;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        /* Slow Background Animation */
+        @keyframes bgAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 40px;
+            background: linear-gradient(45deg, gold, orange, gold);
+            background-size: 200% auto;
+
+            animation: shine 3s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .tile-link {
+            text-decoration: none;
+        }
+
+        .tile-button {
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            font-size: 18px;
+            color: gold;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            cursor: pointer;
+            transition: 0.4s ease;
+            width: 100%;
+        }
+
+        .tile-button:hover {
+            background: linear-gradient(45deg, gold, orange);
+            color: black;
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.4);
+        }
+
+    </style>
+</head>
+
+<body>
+
+<h1>Italus Vitrified - Tiles Collection</h1>
+
+<div class="dashboard">
+
+    <a class="tile-link" href="Punch series/punch.html">
+        <button class="tile-button">PUNCH</button>
+    </a>
+
+    <a class="tile-link" href="Blossom punch.html">
+        <button class="tile-button">BLOSSOM PUNCH</button>
+    </a>
+
+    <a class="tile-link" href="Book match/Book Match.html">
+        <button class="tile-button">Book Match</button>
+    </a>
+
+    <a class="tile-link" href="product4.html">
+        <button class="tile-button">Onyx Beige</button>
+    </a>
+
+    <a class="tile-link" href="product5.html">
+        <button class="tile-button">Marquina Black</button>
+    </a>
+
+    <a class="tile-link" href="product6.html">
+        <button class="tile-button">Carrara Gold</button>
+    </a>
+
+    <a class="tile-link" href="product7.html">
+        <button class="tile-button">Ocean Grey</button>
+    </a>
+
+    <a class="tile-link" href="product8.html">
+        <button class="tile-button">Rustic Stone</button>
+    </a>
+
+    <a class="tile-link" href="product9.html">
+        <button class="tile-button">Royal Sand</button>
+    </a>
+
+    <a class="tile-link" href="product10.html">
+        <button class="tile-button">Urban Concrete</button>
+    </a>
+
+</div>
+
+</body>
+</html>
